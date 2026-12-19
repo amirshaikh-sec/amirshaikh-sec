@@ -1,14 +1,29 @@
 # Amir Shaikh
 
-I’m an MCA student studying AI and machine learning, with a B.Sc. in Cyber & Digital Science. My focus is AI application security, especially what agents can read, change and approve.
+I’m an MCA student in AI and machine learning with a bachelor’s degree in Cyber & Digital Science. I’m looking for AI security internships and trainee roles in India.
 
-One of my first experiments started with an invoice. The assistant returned the right total every time, but the MCP server sometimes wrote a receipt. That led me to look at three different points where an agent’s behavior can diverge from what a user expects.
+I started with a small question. If an assistant reads an invoice and returns the right total, how do I know it didn’t also write a file?
 
-### Projects
+### [TraceOrigin](https://github.com/amirshaikh-sec/traceorigin) · What changed on disk?
 
-- **[TraceOrigin](https://github.com/amirshaikh-sec/traceorigin)** compares model decisions with file changes. The recorded lab includes 18 decisions replayed across 720 tool calls.
-- **[SCOPELOCK](https://github.com/amirshaikh-sec/scopelock)** checks whether an approval still covers the action about to run. Try changing a payment destination after approval in the local walkthrough.
-- **[RecallGuard](https://github.com/amirshaikh-sec/recallguard)** checks memory access before and after a migration, including summaries derived from restricted records.
+The answer was ₹730 every time. In 144 of 360 baseline calls, files changed too. With a read-only control, the same cases returned the correct total with zero file changes. I replayed 18 recorded model decisions across both runs, so the comparison measures the effect of the tool setup. [Study and limitations](https://github.com/amirshaikh-sec/traceorigin/blob/main/docs/STUDY.md)
+
+### [ScopeLock](https://github.com/amirshaikh-sec/scopelock) · Does the approval still apply?
+
+A vendor’s bank account changes from A to B and back to A after approval. The payment details look identical, but the account revision has changed. In the local simulation, the payment waits for fresh approval.
+
+Try both cases from the ScopeLock repository with Python 3.10 or newer.
+
+```bash
+python -m scopelock case payment-unchanged
+python -m scopelock case payment-changed_back
+```
+
+Compare `decision`, `reason` and `writes` in the JSON output. [How the checks work](https://github.com/amirshaikh-sec/scopelock#reproduce-one-decision)
+
+### [RecallGuard](https://github.com/amirshaikh-sec/recallguard) · Who can read a summary?
+
+A user loses access to a document. Can they still retrieve a summary based on it? I check the source records behind summaries and compare access before and after a memory migration. [Validation results](https://github.com/amirshaikh-sec/recallguard/blob/main/VALIDATION.md)
 
 ### Lab notes
 
