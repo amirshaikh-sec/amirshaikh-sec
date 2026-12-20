@@ -21,6 +21,8 @@ python -m scopelock case payment-changed_back
 
 Compare `decision`, `reason` and `writes` in the JSON output. [How the checks work](https://github.com/amirshaikh-sec/scopelock#reproduce-one-decision)
 
+The [Inspect AI evaluation](https://github.com/amirshaikh-sec/scopelock/blob/main/docs/inspect.md) lets you try the same policy with a model. As a baseline, a rule that checked only the approval record and arguments let 32 of 48 unsafe cases through. The offline test reproduces that result without an API key.
+
 ### [RecallGuard](https://github.com/amirshaikh-sec/recallguard) · Who can read a summary?
 
 A user loses access to a document. Can they still retrieve a summary based on it? I check the source records behind summaries and compare access before and after a memory migration. [Validation results](https://github.com/amirshaikh-sec/recallguard/blob/main/VALIDATION.md)
