@@ -1,8 +1,8 @@
 # Amir Shaikh
 
-I’m an MCA student in AI and machine learning with a bachelor’s degree in Cyber & Digital Science. I’m looking for AI security internships and trainee roles in India.
+I build tools to test what AI agents do with the permissions they’re given.
 
-I started with a small question. If an assistant reads an invoice and returns the right total, how do I know it didn’t also write a file?
+One question got me started. If an assistant reads an invoice and returns the right total, how do I know it didn’t also write a file?
 
 ### Open source · Inspect AI
 
@@ -34,3 +34,7 @@ A user loses access to a document. Can they still retrieve a summary based on it
 ### Lab notes
 
 My [AI security portfolio](https://github.com/amirshaikh-sec/ai-security-portfolio) collects the experiments, test results and write-ups. Start with [prompt injection](https://github.com/amirshaikh-sec/ai-security-portfolio/tree/main/prompt-injection), [agent security](https://github.com/amirshaikh-sec/ai-security-portfolio/tree/main/agent-security) or the [research index](https://github.com/amirshaikh-sec/ai-security-portfolio/tree/main/security-research).
+
+I’m pursuing an MCA in AI and machine learning and hold a bachelor’s degree in Cyber & Digital Science.
+
+I’m open to remote AI security roles and open-source collaboration worldwide.
