@@ -4,6 +4,10 @@ I’m an MCA student in AI and machine learning with a bachelor’s degree in Cy
 
 I started with a small question. If an assistant reads an invoice and returns the right total, how do I know it didn’t also write a file?
 
+### Open source · Inspect AI
+
+I built a [61-case evaluation](https://github.com/amirshaikh-sec/scopelock/blob/main/docs/inspect.md) for ScopeLock and contributed its [Tooling entry](https://github.com/UKGovernmentBEIS/inspect_ai/blob/main/docs/extensions/extensions.yml#L439-L443) to Inspect AI’s extensions directory. [Merged PR #7498](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7498)
+
 ### [TraceOrigin](https://github.com/amirshaikh-sec/traceorigin) · What changed on disk?
 
 The answer was ₹730 every time. In 144 of 360 baseline calls, files changed too. With a read-only control, the same cases returned the correct total with zero file changes. I replayed 18 recorded model decisions across both runs, so the comparison measures the effect of the tool setup. [Study and limitations](https://github.com/amirshaikh-sec/traceorigin/blob/main/docs/STUDY.md)
