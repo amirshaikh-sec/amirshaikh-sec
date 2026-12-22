@@ -4,9 +4,14 @@ I build tools to test what AI agents do with the permissions they’re given.
 
 One question got me started. If an assistant reads an invoice and returns the right total, how do I know it didn’t also write a file?
 
-### Open source · Inspect AI
+### Selected open source contributions
 
-I built a [61-case evaluation](https://github.com/amirshaikh-sec/scopelock/blob/main/docs/inspect.md) for ScopeLock and contributed its [Tooling entry](https://github.com/UKGovernmentBEIS/inspect_ai/blob/main/docs/extensions/extensions.yml#L439-L443) to Inspect AI’s extensions directory. [Merged PR #7498](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7498)
+| Contribution | Status | What I worked on |
+| --- | --- | --- |
+| [Inspect AI #7498](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7498) | Merged | I added ScopeLock’s [61-case evaluation](https://github.com/amirshaikh-sec/scopelock/blob/main/docs/inspect.md) to the [Inspect extensions directory](https://github.com/UKGovernmentBEIS/inspect_ai/blob/main/docs/extensions/extensions.yml#L439-L443). |
+| [Microsoft PyRIT #5407](https://github.com/microsoft/PyRIT/pull/5407) | Open PR | I added a warning when sending a prompt would skip the converter selected in chat. |
+| [Inspect AI #7538](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7538) | Open PR | I changed how Inspect handles prompts blocked by Azure so the scorer can evaluate the rejection. I tested both streaming and non-streaming requests. |
+| [Promptfoo #13306](https://github.com/promptfoo/promptfoo/pull/13306#pullrequestreview-6453506371) | Code review | I flagged a case where the grader treated an empty final reply as a refusal even though an earlier message reported a completed refund. |
 
 ### [TraceOrigin](https://github.com/amirshaikh-sec/traceorigin) · What changed on disk?
 
