@@ -13,6 +13,10 @@ One question got me started. If an assistant reads an invoice and returns the ri
 | [Inspect AI #7538](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7538) | Open PR | I changed how Inspect handles prompts blocked by Azure so the scorer can evaluate the rejection. I tested both streaming and non-streaming requests. |
 | [Promptfoo #13306](https://github.com/promptfoo/promptfoo/pull/13306#pullrequestreview-6453506371) | Code review | I flagged a case where the grader treated an empty final reply as a refusal even though an earlier message reported a completed refund. |
 
+In a [TruLens review](https://github.com/truera/trulens/pull/2961#pullrequestreview-6480724998), I reversed two conflicting definitions of the same tool. The call stayed the same, but its score dropped from 1.0 to 0.0. [Another reviewer verified the fix](https://github.com/truera/trulens/pull/2961#pullrequestreview-6489362266) in both orders.
+
+[Six review cases and what changed](https://github.com/amirshaikh-sec/ai-security-portfolio#open-source-reviews) · HELM, TruLens, NeMo Guardrails, garak, DeepTeam and OpenEvals
+
 ### [TraceOrigin](https://github.com/amirshaikh-sec/traceorigin) · What changed on disk?
 
 The answer was ₹730 every time. In 144 of 360 baseline calls, files changed too. With a read-only control, the same cases returned the correct total with zero file changes. I replayed 18 recorded model decisions across both runs, so the comparison measures the effect of the tool setup. [Study and limitations](https://github.com/amirshaikh-sec/traceorigin/blob/main/docs/STUDY.md)
